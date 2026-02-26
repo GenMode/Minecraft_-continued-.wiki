@@ -23,7 +23,7 @@
 | :-: | :-: | :- | :-: | :- |
 | nbt | string | Specifies the NBT to retrieve or remove | `/data` | "..." |
 | target | string | Specifies a target whose NBT is to be operated on | `/data` | "..." |
-| type | string | Specifies the type of target to operate on | `/data` | "<[#TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)>" |
+| type | string | Specifies the type of target to operate on | `/data` | "<`#TYPE_SELECTORS`>" <br></br><br>Inputs:</br><br>- [TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)</br> |
 
 <br></br>
 ### Type Selectors
