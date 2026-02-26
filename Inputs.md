@@ -26,7 +26,7 @@
 | #SLOT_SELECTORS | compound | | `data_api` | <`#SLOT_SELECTORS`> <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
 | #TARGET_SELECTORS  | compound | | `/data` | <`TARGET_SELECTORS`> <br></br><br>Inputs:</br><br>- [TARGET_SECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#target-selectors)</br> |
 | chiseled_bookshelf | position | | `data_api` | {`chiseled_bookshelf: "..."`} |
-| container | position & entity | | `data_api` | {`container: "..."`} |
+| container | position or entity | | `data_api` | {`container: "..."`} |
 | ender_chest | entity | | `data_api` | {`ender_chest: "..."`} |
 | inventory | entity | | `data_api` | {`inventory: "..."`} |
 
@@ -53,7 +53,7 @@
 | Selector | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
 | slot | string | Specifies the slot to retrieve or remove from | `/item` | "..." |
-| target | entity, position, & storage | Specifies a target whose NBT is to be operated on | `/item` | "..." |
+| target | entity, position, or storage | Specifies a target whose NBT is to be operated on | `/item` | "..." |
 | type | string | Specifies the type of target to operate on | `/item` | "<`#TYPE_SELECTORS`>" <br></br><br>Inputs:</br><br>- [TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)</br> |
 
 <br></br>
@@ -62,7 +62,7 @@
 | Selector | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
 | nbt | string | Specifies the NBT to retrieve or remove | `/data` | "..." |
-| target | entity, position, & storage | Specifies a target whose NBT is to be operated on | `/data` | "..." |
+| target | entity, position, or storage | Specifies a target whose NBT is to be operated on | `/data` | "..." |
 | type | string | Specifies the type of target to operate on | `/data` | "<`#TYPE_SELECTORS`>" <br></br><br>Inputs:</br><br>- [TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)</br> |
 
 <br></br>
