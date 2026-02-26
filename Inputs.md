@@ -23,4 +23,4 @@
 | :-: | :-: | :- | :-: | :-: |
 | nbt | string | Specifies the NBT to retrieve or remove | `/data` command | "..." |
 | target | string | Specifies a target whose NBT is to be operated on | `/data` command | "..." |
-| type | string | Specifies the type of target to operate on | `/data` command | "<block \| entity \| storage" |
+| type | string | Specifies the type of target to operate on | `/data` command | "<block \| entity \| storage>" |
