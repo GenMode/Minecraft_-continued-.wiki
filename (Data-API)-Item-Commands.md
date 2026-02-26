@@ -9,12 +9,41 @@ Runs commands when triggered my item
 <br></br>
 # Inputs
 
-
 ### Delete
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers |
-| :-: | :-: | :- | :- | :- |
-| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data: {`delete: true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in | none |
+| :-: | :-: | :- | :- | :-: |
+| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data: {`delete: true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in | |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {use: {`delete: true`}}} | Deletes [item](https://minecraft.wiki/w/Item) when triggered | `use` |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`<#TRIGGERS>`: {`delete: true`}}} <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | `attack`, `drop`, `tick`, `use` |
+
+| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+
+| `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `cooldown: ... (use)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+
+| `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `cooldown: ... (use)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `sound: "..."`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: "`<#TRIGGER_TYPE>`", `...`}]}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:consume_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"`</br> <br></br><br>Can use the following parameters:</br><br>`convert_item: {...} (!consume)`, `delete: true (!consume)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `loot: "..."`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ...`, `sound: "..."`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -71,18 +100,33 @@ Notes:
 | :-: | :-: | :- | :- |
 
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`copy_data`: {`...`}}} | Copies from provided data to [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in  <br></br><br>Can use the following parameters:</br><br>`{id: "..."}`, <`#IMPORT_SELECTORS`> <br></br><br>Inputs:</br><br>- [IMPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br></br> |
+
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`run_command`: "`...`"}} | Runs a [command](https://minecraft.wiki/w/Commands) when the [item](https://minecraft.wiki/w/Item) is dropped or spawned in |
+
 | `1.16 to 1.20.2` | `v0.2` | {`summon`: "`...`"} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in |
+
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`summon`: {`...`}}} | Summons an [entity](https://minecraft.wiki/w/Entity) when the item is dropped or spawned in <br></br><br>Can use the following parameters:</br><br>`{type: "..."}`, `{nbt: "..."}`, `{position: "..."}`</br> |
+
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`use`: {`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`delete: true`, `disable_riding: true`, `hand: "<mainhand\|offhand>"`, `run_command: "..."` |
+
 | `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `summon: "..."`</br> |
+
 | `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+
 | `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `cooldown: ... (use)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+
 | `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`<#TRIGGER_TYPE>`: {`...`}}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `convert_item: {...} (!consume)`, `cooldown: ... (use)`, `delete: true (!consume)`, `disable_riding: true (use)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ... (tick)`, `sound: "..."`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+
 | `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: "`<#TRIGGER_TYPE>`", `...`}]}} | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:consume_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"`</br> <br></br><br>Can use the following parameters:</br><br>`convert_item: {...} (!consume)`, `delete: true (!consume)`, `entity_data: {...} (!consume, !use)`, `function: "..."`, `loot: "..."`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `run_command: "..."`, `slot: ...`, `sound: "..."`, `summon: "..."`, `swap: [...] (!consume, !drop)`</br> |
+
+
+
+
+
 
 | MC Version | DP Update | "minecraft:custom_data" | Description |
 | :-: | :-: | :- | :- |
 | `1.21.4+` | `v1.8.3+` | {`item_command_data`: {`...`}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `checked: <true\|false>`, `cooldown: ... (use)`, `disable_riding: true`, `max_uses: ...`, `type: "..."`, `swap_id: ...`</br> |
+
 | `1.21.5 to 1.21.10` | `v1.9.0 to v1.9.5` | {`item_command_data`: {`...`}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `checked: <true\|false>`, `cooldown: ... (use)`, `dismount: true`, `max_uses: ...`, `type: "..."`, `swap_id: ...`</br> |
 | `1.21.5+` | `v1.9.6+` | {`item_command_data`: {`...`}} | Data used for Item Commands <br></br><br>Can use the following parameters:</br><br>`apply_damage: true`, `checked: <true\|false>`, `cooldown: ... (use)`, `max_uses: ...`, `swap_id: ...`</br> |
