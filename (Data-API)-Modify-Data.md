@@ -23,7 +23,7 @@ Replaces data based on specifications
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`export` | Exports data based on specifications | {from: <`...`\|{`...`}\|{`#TARGET_SELECTORS`}>, to: {<`#EXPORT_SELECTORS`>}}</br> <br></br><br>Inputs:</br><br>- [EXPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#export-selectors)</br><br>- [TARGET_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#target-selectors)</br> |
+| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`export` | Exports data based on specifications | {from: <`... \| {...} \| {#TARGET_SELECTORS`}>, to: {<`#EXPORT_SELECTORS`>}}</br> <br></br><br>Inputs:</br><br>- [EXPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#export-selectors)</br><br>- [TARGET_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#target-selectors)</br> |
 </details>
 
 <details>
