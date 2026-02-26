@@ -17,6 +17,17 @@
 <br></br>
 ## Selectors
 
+### Export Selectors
+
+| Selector | Type | Description | Origin | Values |
+| :-: | :-: | :- | :-: | :- |
+| #NBT_SELECTORS | | | `data_api` | <`#NBT_SELECTORS`> <br></br><br>Inputs:</br><br>- [TARGET_SECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#target-selectors)</br> |
+|  | | | `data_api` | |
+|  | | | `data_api` | |
+|  | | | `data_api` | |
+|  | | | `data_api` | |
+
+<br></br>
 ### NBT Selectors
 
 | Selector | Type | Description | Origin | Values |
