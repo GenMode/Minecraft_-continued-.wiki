@@ -10,6 +10,21 @@
 | prepend | string | Prepend data onto the beginning of the pointed-to list or array. | `/data` | "prepend" |
 | set | string | Set the tag specified by `<targetPath>`. | `/data` | "set" |
 
+<br></br>
+### Math Actions
+
+| MC Version | DP Update | Selector | Type | Origin | Values |
+| :-: | :-: | :-: | :-: | :-: | :- |
+| `1.20.2+` | `v1.3.0+` | add  | string | `/scoreboard` | "add" |
+| `1.20.2+` | `v1.3.0+` | divide  | string | `/scoreboard` | "divide" |
+| `1.21+` | `v1.6.0+` | mean  | string | `data_api` | "mean" |
+| `1.21+` | `v1.6.0+` | median  | string | `data_api` | "median" |
+| `1.21+` | `v1.6.0+` | mode  | string | `data_api` | "mode" |
+| `1.20.2+` | `v1.3.0+` | multiply  | string | `/scoreboard` | "multiply" |
+| `1.21+` | `v1.6.0+` | range  | string | `data_api` | "range" |
+| `1.20.2+` | `v1.3.0+` | square  | string | `data_api` | "square" |
+| `1.20.2+` | `v1.3.0+` | square_root  | string | `data_api` | "square_root" |
+| `1.20.2+` | `v1.3.0+` | subtract  | string | `/scoreboard` | "subtract" |
 
 
 
