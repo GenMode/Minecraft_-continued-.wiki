@@ -28,7 +28,7 @@
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`import` | Imports data based on specifications | {`from: {<#IMPORT_SELECTORS>}`, `to: {<#/DATA_SELECTORS>}`} |
+| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`import` | Imports data based on specifications | {from: {<`#IMPORT_SELECTORS`>}, to: {<`#DATA_SELECTORS`>}`} <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br><br>- [Import_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br> |
 
 
 <br></br>
