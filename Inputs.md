@@ -5,7 +5,7 @@
 | Action | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
 | append | string | Append data onto the end of the pointed-to list or array | `/data` | "append" |
-| insert | string | Insert data into the pointed-to list or array as element `<index>`, then shift higher elements one position upward | `/data` | "insert <index>" |
+| insert | string | Insert data into the pointed-to list or array as element `<index>` | `/data` | "insert <index>" |
 | merge | string | Merge data into the pointed-to object. | `/data` | "merge" |
 | prepend | string | Prepend data onto the beginning of the pointed-to list or array. | `/data` | "prepend" |
 | set | string | Set the tag specified by `<targetPath>`. | `/data` | "set" |
