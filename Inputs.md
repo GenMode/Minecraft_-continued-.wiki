@@ -17,6 +17,14 @@
 <br></br>
 ## Selectors
 
+### Selector Types
+
+| Selector | Type | Description | Origin | Values |
+| :-: | :-: | :- | :-: | :-: |
+| block | string | Specifies the NBT to retrieve or remove | `/data` command | "..." |
+| entity | string | Specifies a target whose NBT is to be operated on | `/data` command | "..." |
+| storage | string | Specifies the type of target to operate on | `/data` command | "<block \| entity \| storage>" |
+
 <br></br>
 ### Target Selectors
 
@@ -24,4 +32,6 @@
 | :-: | :-: | :- | :-: | :-: |
 | nbt | string | Specifies the NBT to retrieve or remove | `/data` command | "..." |
 | target | string | Specifies a target whose NBT is to be operated on | `/data` command | "..." |
-| type | string | Specifies the type of target to operate on | `/data` command | "<block \| entity \| storage>" |
+| type | string | Specifies the type of target to operate on | `/data` command | "<#SELECTOR_TYPES>" |
+
+
