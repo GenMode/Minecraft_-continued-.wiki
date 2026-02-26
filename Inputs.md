@@ -20,7 +20,7 @@
 ### Export Selectors
 
 | Selector | Type | Origin | Values |
-| :-: | :-: | :- | :- |
+| :-: | :-: | :-: | :- |
 | #NBT_SELECTORS | compound | `/tellraw` | <`#NBT_SELECTORS`> <br></br><br>Inputs:</br><br>- [NBT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#nbt-selectors)</br> |
 | #SCORE_SELECTORS | compound | `data_api` | <`#SCORE_SELECTORS`> <br></br><br>Inputs:</br><br>- [SCORE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#scoreboard-selectors)</br> |
 | #SLOT_SELECTORS | compound | `data_api` | <`#SLOT_SELECTORS`> <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
