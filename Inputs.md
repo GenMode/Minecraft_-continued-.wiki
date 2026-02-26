@@ -77,7 +77,7 @@
 | :-: | :-: | :- | :-: | :- |
 | [block](https://minecraft.wiki/w/Block_entity) | position | Specifies a block to retrieve or remove NBT from | `/tellraw` | {`block: "..."`, `nbt: "..."`} |
 | [entity](https://minecraft.wiki/w/Entity) | entity | Specifies an entity to retrieve or remove NBT from | `/tellraw` | {`entity: "..."`, `nbt: "..."`} |
-| [storage](https://minecraft.wiki/w/Command_storage_format) | storage | Specifies a storage to retrieve or remove NBT from | `/tellraw` | {`storages: "..."`, `nbt: "..."`} |
+| [storage](https://minecraft.wiki/w/Command_storage_format) | storage | Specifies a storage to retrieve or remove NBT from | `/tellraw` | {`storage: "..."`, `nbt: "..."`} |
 
 <br></br>
 ### Scoreboard Selectors
