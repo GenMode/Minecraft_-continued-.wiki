@@ -17,6 +17,15 @@
 <br></br>
 ## Selectors
 
+### NBT Selectors
+
+| Selector | Type | Description | Origin | Values |
+| :-: | :-: | :- | :-: | :- |
+| [block](https://minecraft.wiki/w/Block_entity) | string | An object associated with certain [blocks](https://minecraft.wiki/w/Block) | `/tellraw` | {`block: "..."`, `nbt: "..."`} |
+| [entity](https://minecraft.wiki/w/Entity) | string | A dynamic moving object. | `/tellraw` | {`entity: "..."`, `nbt: "..."`} |
+| [storage](https://minecraft.wiki/w/Command_storage_format) | string | Stores information about the /[data](https://minecraft.wiki/w/Commands/data) command storage in the world | `/tellraw` | {`storages: "..."`, `nbt: "..."`} |
+
+<br></br>
 ### Target Selectors
 
 | Selector | Type | Description | Origin | Values |
