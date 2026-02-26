@@ -94,7 +94,7 @@
 | :-: | :-: | :- | :-: | :- |
 | slot | string | Specifies the slot to retrieve or remove from | `/item` | "..." |
 | target | entity, position, or storage | Specifies a target whose NBT is to be operated on | `/item` | "..." |
-| type | string | Specifies the type of target to operate on | `/item` | `"#TYPE_SELECTORS"` <br></br><br>Inputs:</br><br>- [TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)</br> |
+| type | string | Specifies the type of target to operate on | `/item` | "`#TYPE_SELECTORS`" <br></br><br>Inputs:</br><br>- [TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)</br> |
 
 <br></br>
 ### Type Selectors
