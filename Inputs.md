@@ -21,9 +21,9 @@
 
 | Selector | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
-| [block](https://minecraft.wiki/w/Block_entity) | string | An object associated with certain [blocks](https://minecraft.wiki/w/Block) | `/tellraw` | {`block: "..."`, `nbt: "..."`} |
-| [entity](https://minecraft.wiki/w/Entity) | string | A dynamic moving object. | `/tellraw` | {`entity: "..."`, `nbt: "..."`} |
-| [storage](https://minecraft.wiki/w/Command_storage_format) | string | Stores information about the /[data](https://minecraft.wiki/w/Commands/data) command storage in the world | `/tellraw` | {`storages: "..."`, `nbt: "..."`} |
+| [block](https://minecraft.wiki/w/Block_entity) | string | Specifies a block to retrieve or remove NBT from | `/tellraw` | {`block: "..."`, `nbt: "..."`} |
+| [entity](https://minecraft.wiki/w/Entity) | string | Specifies an entity to retrieve or remove NBT from | `/tellraw` | {`entity: "..."`, `nbt: "..."`} |
+| [storage](https://minecraft.wiki/w/Command_storage_format) | string | Specifies a storage to retrieve or remove NBT from | `/tellraw` | {`storages: "..."`, `nbt: "..."`} |
 
 <br></br>
 ### Target Selectors
