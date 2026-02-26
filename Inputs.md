@@ -31,7 +31,7 @@
 
 | Selector | Type | Origin | Values |
 | :-: | :-: | :-: | :- |
-| #DATA_SELECTORS  | compound | `/data` | <`DATA_SELECTORS`> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
+| #DATA_SELECTORS  | compound | `/data` | <`#DATA_SELECTORS`> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
 | #NBT_SELECTORS | compound | `/tellraw` | <`#NBT_SELECTORS`> <br></br><br>Inputs:</br><br>- [NBT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#nbt-selectors)</br> |
 | #SCORE_SELECTORS | compound | `data_api` | <`#SCORE_SELECTORS`> <br></br><br>Inputs:</br><br>- [SCORE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#scoreboard-selectors)</br> |
 | #SLOT_SELECTORS | compound | `data_api` | <`#SLOT_SELECTORS`> <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
@@ -45,7 +45,7 @@
 
 | MC Version | DP Update | Selector | Type | Origin | Values |
 | :-: | :-: | :-: | :-: | :-: | :- |
-| `1.21.5+` | `v1.9.0+` | #DATA_SELECTORS  | compound | `/data` | <`DATA_SELECTORS`> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
+| `1.21.5+` | `v1.9.0+` | #DATA_SELECTORS  | compound | `/data` | <`#DATA_SELECTORS`> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
 | `1.20.2+` | `v1.3.0+` | #NBT_SELECTORS | compound | `/tellraw` | <`#NBT_SELECTORS`> <br></br><br>Inputs:</br><br>- [NBT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#nbt-selectors)</br> |
 | `1.20.2+` | `v1.3.0+` | #SCORE_SELECTORS | compound | `data_api` | <`#SCORE_SELECTORS`> <br></br><br>Inputs:</br><br>- [SCORE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#scoreboard-selectors)</br> |
 | `1.21.5+` | `v1.9.0+` | #SLOT_SELECTORS | compound | `data_api` | <`#SLOT_SELECTORS`> <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
