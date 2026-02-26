@@ -17,21 +17,21 @@
 <br></br>
 ## Selectors
 
-### Selector Types
-
-| Selector | Type | Description | Origin | Values |
-| :-: | :-: | :- | :-: | :-: |
-| block | string | Specifies the NBT to retrieve or remove | `/data` command | "..." |
-| entity | string | Specifies a target whose NBT is to be operated on | `/data` command | "..." |
-| storage | string | Specifies the type of target to operate on | `/data` command | "<block \| entity \| storage>" |
-
-<br></br>
 ### Target Selectors
 
 | Selector | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :-: |
 | nbt | string | Specifies the NBT to retrieve or remove | `/data` command | "..." |
 | target | string | Specifies a target whose NBT is to be operated on | `/data` command | "..." |
-| type | string | Specifies the type of target to operate on | `/data` command | "<#SELECTOR_TYPES>" |
+| type | string | Specifies the type of target to operate on | `/data` command | "<#TYPE_SELECTORS>" <br></br><br>Inputs:</br><br>- [Type Selectors](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type_selectors)</br> |
+
+<br></br>
+### Type Selectors
+
+| Selector | Type | Description | Origin | Values |
+| :-: | :-: | :- | :-: | :-: |
+| [block](https://minecraft.wiki/w/Block_entity) | string | An object associated with certain [blocks](https://minecraft.wiki/w/Block) | `/data` command | "block" |
+| [entity](https://minecraft.wiki/w/Entity) | string | A dynamic moving object. | `/data` command | "entity" |
+| [storage](https://minecraft.wiki/w/Command_storage_format) | string | Stores information about the /[data](https://minecraft.wiki/w/Commands/data) command storage in the world | `/data` command | "storage" |
 
 
