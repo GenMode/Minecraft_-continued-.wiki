@@ -30,9 +30,22 @@
 
 <br></br>
 <br></br>
-## Selectors
+## Parameters
+
+### Summon
+
+| Selector | Type | Description | Origin | Values |
+| :-: | :-: | :- | :-: | :- |
+| nbt | string | Specifies the NBT to set for entity | `/summon` | "..." |
+| position | string | Specifies location to summon at | `/summon` | "..." |
+| type | string | Specifies entity type | `/summon` | "..." |
+
+
 
 <br></br>
+<br></br>
+## Selectors
+
 ### Data Selectors
 
 | Selector | Type | Description | Origin | Values |
