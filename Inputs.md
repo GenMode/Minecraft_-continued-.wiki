@@ -21,7 +21,15 @@
 
 | Selector | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
-| #NBT_SELECTORS | | | `data_api` | <`#NBT_SELECTORS`> <br></br><br>Inputs:</br><br>- [TARGET_SECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#target-selectors)</br> |
+| #NBT_SELECTORS | compound | | `/tellraw` | <`#NBT_SELECTORS`> <br></br><br>Inputs:</br><br>- [NBT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#nbt-selectors)</br> |
+| #SCORE_SELECTORS | compound | | `data_api` | <`#SCORE_SELECTORS`> <br></br><br>Inputs:</br><br>- [SCORE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#scoreboard-selectors)</br> |
+| #TARGET_SELECTORS  | compound | | `/data` | <`TARGET_SELECTORS`> <br></br><br>Inputs:</br><br>- [TARGET_SECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#target-selectors)</br> |
+| chiseled_bookshelf | position | | `data_api` | {`chiseled_bookshelf: "..."`} |
+| container | position & entity | | `data_api` | {`container: "..."`} |
+| ender_chest | entity | | `data_api` | {`ender_chest: "..."`} |
+| inventory | entity | | `data_api` | {`inventory: "..."`} |
+|  | | | `data_api` | |
+|  | | | `data_api` | |
 |  | | | `data_api` | |
 |  | | | `data_api` | |
 |  | | | `data_api` | |
@@ -32,9 +40,17 @@
 
 | Selector | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
-| [block](https://minecraft.wiki/w/Block_entity) | string | Specifies a block to retrieve or remove NBT from | `/tellraw` | {`block: "..."`, `nbt: "..."`} |
-| [entity](https://minecraft.wiki/w/Entity) | string | Specifies an entity to retrieve or remove NBT from | `/tellraw` | {`entity: "..."`, `nbt: "..."`} |
-| [storage](https://minecraft.wiki/w/Command_storage_format) | string | Specifies a storage to retrieve or remove NBT from | `/tellraw` | {`storages: "..."`, `nbt: "..."`} |
+| [block](https://minecraft.wiki/w/Block_entity) | position | Specifies a block to retrieve or remove NBT from | `/tellraw` | {`block: "..."`, `nbt: "..."`} |
+| [entity](https://minecraft.wiki/w/Entity) | entity | Specifies an entity to retrieve or remove NBT from | `/tellraw` | {`entity: "..."`, `nbt: "..."`} |
+| [storage](https://minecraft.wiki/w/Command_storage_format) | storage | Specifies a storage to retrieve or remove NBT from | `/tellraw` | {`storages: "..."`, `nbt: "..."`} |
+
+<br></br>
+### Scoreboard Selectors
+
+| Selector | Type | Description | Origin | Values |
+| :-: | :-: | :- | :-: | :- |
+| name | string | Scoreboard entry of player | `/tellraw` | {score: {`nbt: "..."`}} |
+| objective | string | Name of scoreboard objective to target | `/tellraw` | {score: {`objective: "..."`}} |
 
 <br></br>
 ### Target Selectors
@@ -42,7 +58,7 @@
 | Selector | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
 | nbt | string | Specifies the NBT to retrieve or remove | `/data` | "..." |
-| target | string | Specifies a target whose NBT is to be operated on | `/data` | "..." |
+| target | entity, position, & storage | Specifies a target whose NBT is to be operated on | `/data` | "..." |
 | type | string | Specifies the type of target to operate on | `/data` | "<`#TYPE_SELECTORS`>" <br></br><br>Inputs:</br><br>- [TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)</br> |
 
 <br></br>
