@@ -4,11 +4,11 @@
 
 | Action | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
-| append | string | Append the source data or direct value data onto the end of the pointed-to list or array | `/data` | "append" |
-| insert | string | Insert the source data or direct value data into the pointed-to list or array as element `<index>`, then shift higher elements one position upward | `/data` | "insert <index>" |
-| merge | string | Merge the source data or direct value data into the pointed-to object. | `/data` | "merge" |
-| prepend | string | Prepend the source data or direct value data onto the beginning of the pointed-to list or array. | `/data` | "prepend" |
-| set | string | Set the tag specified by `<targetPath>` to the source data or direct value data. | `/data` | "set" |
+| append | string | Append data onto the end of the pointed-to list or array | `/data` | "append" |
+| insert | string | Insert data into the pointed-to list or array as element `<index>`, then shift higher elements one position upward | `/data` | "insert <index>" |
+| merge | string | Merge data into the pointed-to object. | `/data` | "merge" |
+| prepend | string | Prepend data onto the beginning of the pointed-to list or array. | `/data` | "prepend" |
+| set | string | Set the tag specified by `<targetPath>`. | `/data` | "set" |
 
 
 
