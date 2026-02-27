@@ -1,5 +1,4 @@
 # About
-*Welcome to the Data API wiki*
 
 Runs actions when triggered
 
