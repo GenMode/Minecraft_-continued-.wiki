@@ -21,7 +21,7 @@
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`export` | Exports data based on specifications `(including player data)` | {from: <`... \| {...} \| {#DATA_SELECTORS}`>, to: {`#EXPORT_SELECTORS`}}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br><br>- [EXPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#export-selectors)</br> |
+| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`export` | Exports data based on specifications `(including player data)` | {from: <`... \| {... \| #DATA_SELECTORS}`>, to: {`#EXPORT_SELECTORS`}}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br><br>- [EXPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#export-selectors)</br> |
 
 <br></br>
 ### Import Data
