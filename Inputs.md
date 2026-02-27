@@ -44,8 +44,8 @@
 
 | Selector | Type | Description | Values |
 | :-: | :-: | :- | :- |
-| min | int | Sets the minimum value in a range | {`min: ...`} <br></br><br>[`..., #MAX`]</br> |
-| max | int | Sets the maximum value in a range | {`max: ...`} <br></br><br>[`#MIN, ...`]</br> |
+| min | int | Sets the minimum value in a range | {`min: ...`} <br>[`..., #MAX`]</br> |
+| max | int | Sets the maximum value in a range | {`max: ...`} <br>[`#MIN, ...`]</br> |
 
 ### Summon
 
@@ -95,7 +95,7 @@
 | `1.21.5+` | `v1.10.0+` | color | color_id/string | `data_api` | {`color: "..."`} |
 | `1.21.5+` | `v1.9.0+` | entity_id | entity | `data_api` | {`entity_id: "..."`} |
 | `1.20.2+` | `v1.3.0+` | loot | string | `data_api` | {`loot: "..."`} <br>{`loot_table: "..."`}</br> |
-| `1.20.2+` | `v1.3.0+` | range | compound | `data_api` | {`max: ...`, `min: ...`} <br></br><br>[`...`, `...`]</br> |
+| `1.20.2+` | `v1.3.0+` | range | compound | `data_api` | {`max: ...`, `min: ...`} <br>[`...`, `...`]</br> |
 
 
 <br></br>
