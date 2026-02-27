@@ -43,7 +43,7 @@
 
 | Selector | Type | Description | Values |
 | :-: | :-: | :- | :- |
-| components | compound | Sets [item components](https://minecraft.wiki/w/Item_components) | {...} |
+| components | compound | Sets [item components](https://minecraft.wiki/w/Item_components) | { ... } |
 | count | int | Sets count of an item | ... |
 | id | string | Sets the id of an item | "..."<br>"`#NAMESPACE`:`...`"</br> |
 
