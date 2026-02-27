@@ -35,17 +35,17 @@
 
 | Selector | Type | Description | Origin | Values |
 | :-: | :-: | :- | :-: | :- |
-| break | string | Sets if the item breaks when reaching 0 durability | `data_api` | "`<false \| force \| true>`" |
-| max_damage | int | Defines the max damage of the item `(defaults to max_damage component)` | `data_api` | ... |
-| value | int | Defines the damage dealt to the item's durability `(defaults to 1)` | `data_api` | ... |
+| break | string | Sets if the [item](https://minecraft.wiki/w/Item_(entity)) breaks when reaching 0 durability | `data_api` | "`<false \| force \| true>`" |
+| max_damage | int | Defines the max damage of the [item](https://minecraft.wiki/w/Item_(entity)) `(defaults to max_damage component)` | `data_api` | ... |
+| value | int | Defines the damage dealt to the [item](https://minecraft.wiki/w/Item_(entity))'s durability `(defaults to 1)` | `data_api` | ... |
 
 ### Item
 
 | Selector | Type | Description | Values |
 | :-: | :-: | :- | :- |
-| components | compound | Sets [item components](https://minecraft.wiki/w/Item_components) | { ... } |
-| count | int | Sets count of an item | ... |
-| id | string | Sets the id of an item | "..."<br>"`#NAMESPACE`:`...`"</br> |
+| components | compound | Sets [item](https://minecraft.wiki/w/Item_(entity)) components | {`#ITEM_COMPONENTS`} <br></br><br>Inputs:</br><br>- [ITEM_COMPONENTS](https://minecraft.wiki/w/Item_components)</br> |
+| count | int | Sets count of an [item](https://minecraft.wiki/w/Item_(entity)) | ... |
+| id | string | Sets the id of an [item](https://minecraft.wiki/w/Item_(entity)) | "..."<br>"`#NAMESPACE`:`...`"</br> |
 
 ### Range
 
@@ -106,8 +106,8 @@
 
 | MC Version | DP Update | Selector | Type | Origin | Values |
 | :-: | :-: | :-: | :-: | :-: | :- |
-| id | string | Name of item | `/give` | "..."<br>"`#NAMESPACE`:`...`"</br> |
-| item | compound | Internal data of item | `N/A` | {`#ITEM_PARAMETERS`} <br></br><br>Inputs:</br><br>- [ITEM_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item)</br> |
+| id | string | Name of [item](https://minecraft.wiki/w/Item_(entity)) | `/give` | "..."<br>"`#NAMESPACE`:`...`"</br> |
+| item | compound | Internal data of [item](https://minecraft.wiki/w/Item_(entity)) | `N/A` | {`#ITEM_PARAMETERS`} <br></br><br>Inputs:</br><br>- [ITEM_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item)</br> |
 
 ### NBT Selectors
 
