@@ -1,7 +1,6 @@
 # About
-*Welcome to the Data API wiki*
 
-`modify_data` replaces data based on specifications
+Replaces data based on specifications
 
 
 
