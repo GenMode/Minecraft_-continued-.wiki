@@ -45,7 +45,7 @@
 | :-: | :-: | :- | :- |
 | components | compound | Sets [item components](https://minecraft.wiki/w/Item_components) | {...} |
 | count | int | Sets count of an item | ... |
-| id | string | Sets the id of an item | "..."<br>"...:..."</br> |
+| id | string | Sets the id of an item | "..."<br>"#NAMESPACE:..."</br> |
 
 ### Range
 
@@ -106,7 +106,7 @@
 
 | MC Version | DP Update | Selector | Type | Origin | Values |
 | :-: | :-: | :-: | :-: | :-: | :- |
-| id | string | Name of item | `/give` | "..."<br>"...:..."</br> |
+| id | string | Name of item | `/give` | "..."<br>"#NAMESPACE:..."</br> |
 | item | compound | Internal data of item | `N/A` | {`#ITEM_PARAMETERS`} <br></br><br>Inputs:</br><br>- [ITEM_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item)</br> |
 
 ### NBT Selectors
