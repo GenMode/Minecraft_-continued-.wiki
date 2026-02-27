@@ -40,6 +40,13 @@
 | max_damage | int | Defines the max damage of the item `(defaults to max_damage component)` | `data_api` | ... |
 | value | int | Defines the damage dealt to the item's durability `(defaults to 1)` | `data_api` | ... |
 
+### Range
+
+| Selector | Type | Description || Values |
+| :-: | :-: | :- | :- |
+| min | int | Sets the minimum value in a range | {min: ...} <br></br><br>[..., `#MAX`]</br> |
+| max | int | Sets the maximum value in a range | {max: ...} <br></br><br>[`#MIN`, ...]</br> |
+
 ### Summon
 
 | Selector | Type | Description | Origin | Values |
