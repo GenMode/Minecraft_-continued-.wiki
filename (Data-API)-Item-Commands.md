@@ -24,16 +24,6 @@ Runs actions when triggered
 | `1.21.4 to 1.21.11` | `v1.8.3 to v1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `convert_item: #ITEM_SELECTORS`}]}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br></br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Copies data onto [item](https://minecraft.wiki/w/Item) when triggered | `"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"` | item_command |
 | `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `convert_item: #ITEM_SELECTORS`}]}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br></br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Copies data onto [item](https://minecraft.wiki/w/Item) when triggered | `"dropped_item"`, `"equipped_item"`, `"player_hurt_entity"`, `"tick"`, `"using_item"` | item_command |
 
-### Delete
-
-| MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
-| :-: | :-: | :- | :- | :-: | :-: |
-| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data: {`delete: true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in | | nbt_tag |
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {use: {`delete: true`}}} | Deletes [item](https://minecraft.wiki/w/Item) when triggered | `use` | use_command |
-| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`delete: true`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command |
-| `1.21.4 to 1.21.11` | `v1.8.3 to v1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `delete: true`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command |
-| `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_command_data`: {`delete`: `<true \| ...>`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command_data |
-
 ### † Disable Riding
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
@@ -73,13 +63,24 @@ Runs actions when triggered
 | `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`particle: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Summons [particles](https://minecraft.wiki/w/Particles_(Java_Edition)) when triggered | any | item_command |
 | `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `particle: "..."`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Summons [particles](https://minecraft.wiki/w/Particles_(Java_Edition)) when triggered | any | item_command |
 
-### Particle
+### Playsound
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
 | :-: | :-: | :- | :- | :-: | :-: |
 | `1.20.5 to 1.21.2` | `v1.5.0 to v1.7.1` | {"minecraft:custom_data": {`#TRIGGERS`: {`playsound: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered | any | item_command |
 | `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`sound: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered | any | item_command |
 | `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `sound: "..."`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered | any | item_command |
+
+
+### Remove
+
+| MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
+| :-: | :-: | :- | :- | :-: | :-: |
+| `1.16 to 1.20.4` | `v0.2 to v1.4.1` | {data: {`delete: true`}} | Deletes [item](https://minecraft.wiki/w/Item_(entity)) when dropped or spawned in | | nbt_tag |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {use: {`delete: true`}}} | Deletes [item](https://minecraft.wiki/w/Item) when triggered | `use` | use_command |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`delete: true`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command |
+| `1.21.4 to 1.21.11` | `v1.8.3 to v1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `delete: true`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command |
+| `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_command_data`: {`remove`: `<true \| ...>`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command_data |
 
 ### Run Command
 
