@@ -42,7 +42,7 @@
 
 ### Range
 
-| Selector | Type | Description || Values |
+| Selector | Type | Description | Values |
 | :-: | :-: | :- | :- |
 | min | int | Sets the minimum value in a range | {min: ...} <br></br><br>[..., `#MAX`]</br> |
 | max | int | Sets the maximum value in a range | {max: ...} <br></br><br>[`#MIN`, ...]</br> |
