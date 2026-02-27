@@ -21,7 +21,7 @@
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`export` | Exports data based on specifications `(including player data)` | {from: <`... \| {... \| #DATA_SELECTORS}`>, to: {`#EXPORT_SELECTORS`}}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br><br>- [EXPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#export-selectors)</br> |
+| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`export` | Exports data based on specifications `(including player data)` | {from: `<... \| {... \| #DATA_SELECTORS}>`, to: {`#EXPORT_SELECTORS`}}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br><br>- [EXPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#export-selectors)</br> |
 
 <br></br>
 ### Import Data
@@ -52,8 +52,8 @@
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5 to 1.21.8` | `v1.9.0 to v1.9.2` | data_api:command/modify_data/integer/`...` | Modifies integer based on specifications <br></br><br>Provides the following functions:</br><br></br>`add`, `divide`, `modify`, `restrict`, `square`, `square_root`</br> | {`value: ...`, `#DATA_SELECTORS`} <br></br><br>restrict -> {`range: <{max: ..., min: ...}` \| [..., ...]>`, `#DATA_SELECTORS`}</br> <br></br><br>square & square_root -> {`#DATA_SELECTORS`}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
-| `1.21.5+` | `v1.9.3+` | data_api:command/modify_data/integer/`...` | Modifies integer based on specifications <br></br><br>Provides the following functions:</br><br></br>`absolute_value`, `add`, `divide`, `modify`, `restrict`, `square`, `square_root`</br> | {`value: ...`, `#DATA_SELECTORS`} <br></br></br><br>restrict -> {`range: <{max: ..., min: ...} \| [..., ...]>`, `#DATA_SELECTORS`}</br> <br></br><br>square & square_root -> {`#DATA_SELECTORS`}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
+| `1.21.5 to 1.21.8` | `v1.9.0 to v1.9.2` | data_api:command/modify_data/integer/`...` | Modifies integer based on specifications <br></br><br>Provides the following functions:</br><br></br>`add`, `divide`, `modify`, `restrict`, `square`, `square_root`</br> | {`value: ...`, `#DATA_SELECTORS`} <br></br><br>restrict -> {`range: #RANGE_SELECTORS`, `#DATA_SELECTORS`}</br> <br></br><br>square & square_root -> {`#DATA_SELECTORS`}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br><br>- [RANGE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#range)</br> |
+| `1.21.5+` | `v1.9.3+` | data_api:command/modify_data/integer/`...` | Modifies integer based on specifications <br></br><br>Provides the following functions:</br><br></br>`absolute_value`, `add`, `divide`, `modify`, `restrict`, `square`, `square_root`</br> | {`value: ...`, `#DATA_SELECTORS`} <br></br></br><br>restrict -> {`range: #RANGE_SELECTORS`, `#DATA_SELECTORS`}</br> <br></br><br>square & square_root -> {`#DATA_SELECTORS`}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br><br>- [RANGE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#range)</br> |
 
 <br></br>
 ### Modify Player
