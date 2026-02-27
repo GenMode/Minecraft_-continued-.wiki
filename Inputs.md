@@ -37,7 +37,7 @@
 | :-: | :-: | :- | :-: | :- |
 | break | string | Sets if the [item](https://minecraft.wiki/w/Item_(entity)) breaks when reaching 0 durability | `data_api` | "`<false \| force \| true>`" |
 | max_damage | int | Defines the max damage of the [item](https://minecraft.wiki/w/Item_(entity)) `(defaults to max_damage component)` | `data_api` | ... |
-| value | int | Defines the damage dealt to the [item](https://minecraft.wiki/w/Item_(entity))'s durability `(defaults to 1)` | `data_api` | ... |
+| value | int | Defines the damage dealt to the [item's](https://minecraft.wiki/w/Item_(entity)) durability `(defaults to 1)` | `data_api` | ... |
 
 ### Item
 
