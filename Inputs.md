@@ -32,6 +32,14 @@
 <br></br>
 ## Parameters
 
+### Damage
+
+| Selector | Type | Description | Origin | Values |
+| :-: | :-: | :- | :-: | :- |
+| break | string | Sets if the item breaks when reaching 0 durability | `data_api` | "`<false \| force \| true>`" |
+| max_damage | int | Defines the max damage of the item `(defaults to max_damage component)` | `data_api` | ... |
+| value | int | Defines the damage dealt to the item's durability `(defaults to 1)` | `data_api` | ... |
+
 ### Summon
 
 | Selector | Type | Description | Origin | Values |
