@@ -15,7 +15,6 @@ Runs actions when triggered
 | `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`apply_damage: <true \| #DAMAGE_PARAMETERS>`}}} <br></br><br>Inputs:</br><br>- [DAMAGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#damage)</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Damages [item](https://minecraft.wiki/w/Item) durability when triggered | any | item_command |
 | `1.21.4+` | `v1.8.3+` | {`item_command_data`: {`apply_damage: <true \| #DAMAGE_PARAMETERS>`}} <br></br><br>Inputs:</br><br>- [DAMAGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#damage)</br> | Damages [item](https://minecraft.wiki/w/Item) durability when triggered | any | item_command_data |
 
-<br></br>
 ### Convert Item
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
@@ -25,7 +24,6 @@ Runs actions when triggered
 | `1.21.4 to 1.21.11` | `v1.8.3 to v1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `convert_item: #ITEM_SELECTORS`}]}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br></br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Copies data onto [item](https://minecraft.wiki/w/Item) when triggered | `"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"` | item_command |
 | `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `convert_item: #ITEM_SELECTORS`}]}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br></br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Copies data onto [item](https://minecraft.wiki/w/Item) when triggered | `"dropped_item"`, `"equipped_item"`, `"player_hurt_entity"`, `"tick"`, `"using_item"` | item_command |
 
-<br></br>
 ### Delete
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
@@ -36,7 +34,6 @@ Runs actions when triggered
 | `1.21.4 to 1.21.11` | `v1.8.3 to v1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `delete: true`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | `"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"` | item_command |
 | `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `delete: true`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | `"dropped_item"`, `"equipped_item"`, `"player_hurt_entity"`, `"tick"`, `"using_item"` | item_command |
 
-<br></br>
 ### † Disable Riding
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
@@ -47,21 +44,28 @@ Runs actions when triggered
 | `1.21.5 to 1.21.10` | `v1.9.0 to v1.9.5` | {"minecraft:custom_data": {item_command_data: {`dismount: true`}}} | Dismounts player when riding an [entity](https://minecraft.wiki/w/Entity) | any | item_command_data |
 | `1.21.11+` | `REMOVED` | | `using_item` trigger no longer uses scoreboards to track button inputs |
 
-<br></br>
 ### Entity Data
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
 | :-: | :-: | :- | :- | :-: | :-: |
 | `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`entity_data: {...}`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Modifies data of targeted non-player [entity](https://minecraft.wiki/w/Entity) | `attack`, `drop`, `tick` | item_command |
 | `1.21.4 to 1.21.11` | `v1.8.3 to v1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `entity_data: {...}`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Modifies data of targeted non-player [entity](https://minecraft.wiki/w/Entity) | `"data_api:dropped_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"` | item_command |
-| `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `entity_data: {...}`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Modifies data of targeted non-player [entity](https://minecraft.wiki/w/Entity) | `"dropped_item"`, `"player_hurt_entity"`, `"tick"` | item_command |
+| `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `entity_data: {...}`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Modifies data of targeted non-player [entity](https://minecraft.wiki/w/Entity) | any | item_command |
 
+### Function
 
+| MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
+| :-: | :-: | :- | :- | :-: | :-: |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`function: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs function when triggered | any | item_command |
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `function: "..."`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs function when triggered | any | item_command |
 
+### Loot
 
+| MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
+| :-: | :-: | :- | :- | :-: | :-: |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`loot: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Generates [loot](https://minecraft.wiki/w/Loot_table) when triggered | any | item_command |
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `loot: "..."`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Generates [loot](https://minecraft.wiki/w/Loot_table) when triggered | any | item_command |
 
-
-<br></br>
 ### Run Command
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
@@ -70,8 +74,8 @@ Runs actions when triggered
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`use`: {`run_command: "..."`}}} | Runs a [command](https://minecraft.wiki/w/Commands) when triggered <br></br><br>Can use the following parameters:</br><br>`delete: true`, `disable_riding: true`, `hand: "<mainhand\|offhand>"`, `run_command: "..."` | `use` | use_command |
 | `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`run_command: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs a [command](https://minecraft.wiki/w/Commands) when triggered | any | item_command |
 | `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `run_command: "..."`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered | any | item_command |
+| `1.21.11+` | `REMOVED` | | Made obsolete by apply_damage |
 
-<br></br>
 ### Summon
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
@@ -87,17 +91,26 @@ Runs actions when triggered
 <br></br>
 # Conditions
 
-### 
+### † Max Uses
+
+| MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
+| :-: | :-: | :- | :- | :-: | :-: |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`max_uses: ...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Stops running commands at 0 | any | item_command |
+| `1.21.4 to 1.21.11` | `v1.8.3 to 1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `max_uses: ...`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Stops running commands at 0 | any | item_command |
 
 
 
 
 
 
+### Slot
 
-
-
-
+| MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
+| :-: | :-: | :- | :- | :-: | :-: |
+| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`use`: {`hand: "<mainhand\|offhand>"`}}} | Runs command if [item](https://minecraft.wiki/w/Item) is in specified hand | `use` | use_command |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`hand: "<mainhand\|offhand>"`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs command if [item](https://minecraft.wiki/w/Item) is in specified hand | `attack`, `consume`, `use` | item_command |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`slot: "<armor \| container \| weapon>. ..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs command if [item](https://minecraft.wiki/w/Item) is in specified slot | `tick` | item_command |
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `slot: "<armor \| container \| weapon>. ..."`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs command if [item](https://minecraft.wiki/w/Item) is in specified slot | any | item_command |
 
 
 
@@ -155,22 +168,15 @@ Notes:
 | MC Version | DP Update | NBT Tag | Description |
 | :-: | :-: | :- | :- |
 
-| `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {`use`: {`...`}}} | Sets a use function to an [item](https://minecraft.wiki/w/Item) <br></br><br>Can use the following parameters:</br><br>`hand: "<mainhand\|offhand>"` | | use_command |
+| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`#TRIGGERS`: {`...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`</br> | | item_command |
 
+| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": {`#TRIGGERS`: {`...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `swap: [...] (!consume, !drop)`</br> | | item_command |
 
+| `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data": {`#TRIGGERS`: {`...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`cooldown: ... (use)`,`max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`,   `predicate: "..."`,  `swap: [...] (!consume, !drop)`</br> | | item_command |
 
+| `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`cooldown: ... (use)`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `sound: "..."`, `swap: [...] (!consume, !drop)`</br> | | item_command |
 
-
-
-| `1.20.5 to 1.20.6` | `v1.5.0 to v1.5.6` | {"minecraft:custom_data": {`#TRIGGERS`: {`...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters:</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `slot: ... (tick)`</br> | | item_command |
-
-| `1.21 to 1.21.1` | `v1.6.0 to v1.6.3` | {"minecraft:custom_data": {`#TRIGGERS`: {`...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `slot: ... (tick)`, `swap: [...] (!consume, !drop)`</br> | | item_command |
-
-| `1.21.2` | `v1.7.0 to v1.7.1` | {"minecraft:custom_data": {`#TRIGGERS`: {`...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`cooldown: ... (use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `playsound: "..."`, `predicate: "..."`, `slot: ... (tick)`, `swap: [...] (!consume, !drop)`</br> | | item_command |
-
-| `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`...`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`attack`, `consume`, `drop`, `tick`, `use`</br> <br></br><br>Can use the following parameters:</br><br>`cooldown: ... (use)`, `function: "..."`, `hand: "<mainhand\|offhand> (!drop, !tick)"`, `loot: "..."`, `max_uses: ...`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `slot: ... (tick)`, `sound: "..."`, `swap: [...] (!consume, !drop)`</br> | | item_command |
-
-| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `...`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:consume_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"`</br> <br></br><br>Can use the following parameters:</br><br>`function: "..."`, `loot: "..."`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `slot: ...`, `sound: "..."`, `swap: [...] (!consume, !drop)`</br> | | item_command |
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `...`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered <br></br><br>`#TRIGGER_TYPE` uses the following parameters::</br><br>`"data_api:dropped_item"`, `"data_api:equipped_item"`, `"minecraft:consume_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item"`</br> <br></br><br>Can use the following parameters:</br><br>`loot: "..."`, `on_ground: true (drop)`, `on_target: true`, `particle: "..."`, `predicate: "..."`, `sound: "..."`, `swap: [...] (!consume, !drop)`</br> | | item_command |
 
 
 
