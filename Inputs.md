@@ -106,6 +106,7 @@
 
 | MC Version | DP Update | Selector | Type | Origin | Values |
 | :-: | :-: | :-: | :-: | :-: | :- |
+| #IMPORT_SELECTORS  | compound | `data_api` | {`#IMPORT_SELECTORS`} <br></br><br>Inputs:</br><br>- [IMPORT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#import-selectors)</br> |
 | id | string | Name of [item](https://minecraft.wiki/w/Item) | `/give` | "..."<br>"`#NAMESPACE`:`...`"</br> |
 | item | compound | Internal data of [item](https://minecraft.wiki/w/Item) | `N/A` | {`#ITEM_PARAMETERS`} <br></br><br>Inputs:</br><br>- [ITEM_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item)</br> |
 
