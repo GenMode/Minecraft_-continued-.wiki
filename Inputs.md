@@ -10,7 +10,6 @@
 | prepend | string | Prepend data onto the beginning of the pointed-to list or array. | `/data` | "prepend" |
 | set | string | Set the tag specified by `<targetPath>`. | `/data` | "set" |
 
-<br></br>
 ### Math Actions
 
 | MC Version | DP Update | Selector | Type | Origin | Values |
@@ -40,7 +39,6 @@
 | max_damage | int | Defines the max damage of the item `(defaults to max_damage component)` | `data_api` | ... |
 | value | int | Defines the damage dealt to the item's durability `(defaults to 1)` | `data_api` | ... |
 
-<br></br>
 ### Item
 
 | Selector | Type | Description | Values |
@@ -49,7 +47,6 @@
 | count | int | Sets count of an item | ... |
 | id | string | Sets the id of an item | "..."<br>"...:..."</br> |
 
-<br></br>
 ### Range
 
 | Selector | Type | Description | Values |
@@ -57,7 +54,6 @@
 | min | int | Sets the minimum value in a range | {`min: ...`} <br>[`..., #MAX`]</br> |
 | max | int | Sets the maximum value in a range | {`max: ...`} <br>[`#MIN, ...`]</br> |
 
-<br></br>
 ### Summon
 
 | Selector | Type | Description | Origin | Values |
@@ -80,7 +76,6 @@
 | target | entity, position, or storage | Specifies a target whose NBT is to be operated on | `/data` | "..." |
 | type | string | Specifies the type of target to operate on | `/data` | "`#TYPE_SELECTORS`" <br></br><br>Inputs:</br><br>- [TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)</br> |
 
-<br></br>
 ### Export Selectors
 
 | Selector | Type | Origin | Values |
@@ -94,7 +89,6 @@
 | ender_chest | entity | `data_api` | {`ender_chest: "..."`} |
 | inventory | entity | `data_api` | {`inventory: "..."`} |
 
-<br></br>
 ### Import Selectors
 
 | MC Version | DP Update | Selector | Type | Origin | Values |
@@ -108,7 +102,6 @@
 | `1.20.2+` | `v1.3.0+` | loot | string | `data_api` | {`loot: "..."`} <br>{`loot_table: "..."`}</br> |
 | `1.20.2+` | `v1.3.0+` | range | array/compound | `data_api` | `#RANGE_PARAMETERS` <br></br><br>Inputs:</br><br>- [RANGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#range)</br> |
 
-<br></br>
 ### Item Selectors
 
 | MC Version | DP Update | Selector | Type | Origin | Values |
@@ -116,7 +109,6 @@
 | id | string | Name of item | `/give` | "..."<br>"...:..."</br> |
 | item | compound | Internal data of item | `N/A` | {`#ITEM_PARAMETERS`} <br></br><br>Inputs:</br><br>- [ITEM_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item)</br> |
 
-<br></br>
 ### NBT Selectors
 
 | Selector | Type | Description | Origin | Values |
@@ -125,7 +117,6 @@
 | [entity](https://minecraft.wiki/w/Entity) | entity | Specifies an entity to retrieve or remove NBT from | `/tellraw` | {`entity: "..."`, `nbt: "..."`} |
 | [storage](https://minecraft.wiki/w/Command_storage_format) | storage | Specifies a storage to retrieve or remove NBT from | `/tellraw` | {`storage: "..."`, `nbt: "..."`} |
 
-<br></br>
 ### Scoreboard Selectors
 
 | Selector | Type | Description | Origin | Values |
@@ -133,7 +124,6 @@
 | name | string | Scoreboard entry of player | `/tellraw` | {score: {`nbt: "..."`}} |
 | objective | string | Name of scoreboard objective to target | `/tellraw` | {score: {`objective: "..."`}} |
 
-<br></br>
 ### Slot Selectors
 
 | Selector | Type | Description | Origin | Values |
@@ -142,7 +132,6 @@
 | target | entity, position, or storage | Specifies a target whose NBT is to be operated on | `/item` | "..." |
 | type | string | Specifies the type of target to operate on | `/item` | "`#TYPE_SELECTORS`" <br></br><br>Inputs:</br><br>- [TYPE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#type-selectors)</br> |
 
-<br></br>
 ### Type Selectors
 
 | Selector | Type | Description | Origin | Values |
@@ -150,5 +139,3 @@
 | [block](https://minecraft.wiki/w/Block_entity) | string | An object associated with certain [blocks](https://minecraft.wiki/w/Block) | `/data` | "block" |
 | [entity](https://minecraft.wiki/w/Entity) | string | A dynamic moving object. | `/data` | "entity" |
 | [storage](https://minecraft.wiki/w/Command_storage_format) | string | Stores information about the /[data](https://minecraft.wiki/w/Commands/data) command storage in the world | `/data` | "storage" |
-
-
