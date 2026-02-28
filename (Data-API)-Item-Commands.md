@@ -152,8 +152,8 @@ Runs actions when triggered
 | MC Version | DP Update | Custom Data Tags | Description | Compatible Triggers | Type |
 | :-: | :-: | :- | :- | :-: | :-: |
 | `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {`#TRIGGERS`: {on_target: `true`}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs command as the targeted entity | any | item_command ||
-| `1.21.4+` | `v1.8.3+` | {item_commands: [{trigger: "`#TRIGGERS`", on_target: `true`}]} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs command as the targeted entity | any | item_command |
-
+| `1.21.4 to 1.21.5` | `v1.8.3 v1.9.7` | {item_commands: [{trigger: "`#TRIGGERS`", on_target: `true`}]} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs command as the targeted entity | any | item_command |
+| `1.21.5+` | `v1.10.0+` | {item_commands: [{trigger: "`#TRIGGERS`", on_target: `<true \| "thrower" \| "attacker" \| "victim">`}]} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs command as the targeted entity | any | item_command |
 
 
 
