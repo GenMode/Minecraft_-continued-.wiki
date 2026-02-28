@@ -10,8 +10,6 @@ Runs actions when triggered
 
 ### NBT Tags
 
-<br></br>
-<br></br>
 #### Actions
 
 <details>
