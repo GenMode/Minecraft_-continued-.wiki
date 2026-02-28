@@ -72,7 +72,7 @@ Runs actions when triggered
 | `1.21.4+` | `v1.8.3+` | {item_commands: [{trigger: "`#TRIGGERS`", sound: `"..."`}]} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Plays a [sound](https://minecraft.wiki/w/Sound) when triggered | any | item_command |
 
 
-### Remove
+### Remove Item
 
 | MC Version | DP Update | Custom Data Tags | Description | Compatible Triggers | Type |
 | :-: | :-: | :- | :- | :-: | :-: |
