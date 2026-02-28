@@ -67,9 +67,9 @@ Runs actions when triggered
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
 | :-: | :-: | :- | :- | :-: | :-: |
-| `1.20.5 to 1.21.2` | `v1.5.0 to v1.7.1` | {"minecraft:custom_data": {`#TRIGGERS`: {`playsound: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered | any | item_command |
-| `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`sound: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered | any | item_command |
-| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `sound: "..."`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Runs commands when triggered | any | item_command |
+| `1.20.5 to 1.21.2` | `v1.5.0 to v1.7.1` | {"minecraft:custom_data": {`#TRIGGERS`: {`playsound: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Plays a [sound](https://minecraft.wiki/w/Sound) when triggered | any | item_command |
+| `1.21.3 to 1.21.4` | `v1.7.2 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`sound: "..."`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Plays a [sound](https://minecraft.wiki/w/Sound) when triggered | any | item_command |
+| `1.21.4+` | `v1.8.3+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `sound: "..."`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Plays a [sound](https://minecraft.wiki/w/Sound) when triggered | any | item_command |
 
 
 ### Remove
