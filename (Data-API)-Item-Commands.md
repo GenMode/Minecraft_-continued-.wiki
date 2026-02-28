@@ -106,7 +106,7 @@ Runs actions when triggered
 | :-: | :-: | :- | :- | :-: | :-: |
 | `1.21 to 1.21.4` | `v1.6.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`swap: [{...}]`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Cycles through a list of [items](https://minecraft.wiki/w/Item) when triggered | `attack`, `tick`, `use` | item_command |
 | `1.21.4 to 1.21.11` | `v1.8.3 to 1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `swap: [{...}]`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Cycles through a list of [items](https://minecraft.wiki/w/Item) when triggered | `"data_api:equipped_item"`, `"minecraft:player_hurt_entity"`, `"minecraft:tick"`, `"minecraft:using_item" | item_command |
-| `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `swap: [{...}]`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Cycles through a list of [items](https://minecraft.wiki/w/Item) when triggered | `"equipped_item"`, `"player_hurt_entity"`, `"tick"`, `"using_item" | item_command |
+| `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `swap: [{...}]`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Cycles through a list of [items](https://minecraft.wiki/w/Item) when triggered | `"equipped_item`, `player_hurt_entity`, `"tick"`, `"using_item"` | item_command |
 
 
 
