@@ -8,9 +8,9 @@ Runs actions when triggered
 <br></br>
 # Features
 
-### NBT Tags
+## NBT Tags
 
-#### Actions
+### Actions
 
 <details>
 <summary> Apply Damage </summary>
@@ -136,10 +136,6 @@ Runs actions when triggered
 </details>
 
 
-
-
-
-<br></br>
 <br></br>
 ### Conditions
 
@@ -204,8 +200,6 @@ Runs actions when triggered
 </details>
 
 
-
-<br></br>
 <br></br>
 ### Triggers
 
