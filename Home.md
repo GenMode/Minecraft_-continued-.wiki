@@ -1,4 +1,4 @@
-- *Main article: [GenMode wiki](https://github.com/GenMode/Minecraft/wiki)*
+- *Main article: [GenMode](https://github.com/GenMode/Minecraft/wiki)*
 
 
 
