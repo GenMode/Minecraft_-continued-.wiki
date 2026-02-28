@@ -8,9 +8,7 @@ Runs actions when triggered
 <br></br>
 # Features
 
-### NBT Tags
-
-#### Actions
+### Actions
 
 <details>
 <summary> Apply Damage </summary>
@@ -136,8 +134,9 @@ Runs actions when triggered
 </details>
 
 
+
 <br></br>
-#### Conditions
+### Conditions
 
 <details>
 <summary> Check Predicate </summary>
@@ -200,8 +199,9 @@ Runs actions when triggered
 </details>
 
 
+
 <br></br>
-#### Triggers
+### Triggers
 
 <details>
 <summary> Consumed Item </summary>
@@ -262,50 +262,3 @@ Runs actions when triggered
 | `1.21.4 to 1.21.11` | `v1.8.3 to v1.9.7` | {item_commands: [{trigger: `"minecraft:tick"`, `<#ACTIONS \| #CONDITIONS>`}]} <br></br><br>Inputs:</br><br>- [ACTIONS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#actions)</br><br>- [CONDITIONS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#conditions)</br> | Triggers every 5 ticks `(1/4th of a second)` |
 | `1.21.4+` | `v1.8.3+` | {item_commands: [{trigger: `tick`, `<#ACTIONS \| #CONDITIONS>`}]} <br></br><br>Inputs:</br><br>- [ACTIONS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#actions)</br><br>- [CONDITIONS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#conditions)</br> | Triggers every 5 ticks `(1/4th of a second)` |
 </details>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<br></br>
-<br></br><br></br>
-<br></br><br></br>
-<br></br><br></br>
-<br></br><br></br>
-<br></br><br></br>
-<br></br><br></br>
-<br></br><br></br>
-<br></br><br></br>
-<br></br>
-
-
-
-Notes:
-- *The hand of the last `attack|consume|use` [item](https://minecraft.wiki/w/Item) run will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.HandUsed (v1.8.3 and below)`, and `item.hand_used (v1.8.3+)`*
-- *The slot of the last `tick` [item](https://minecraft.wiki/w/Item) run will be stored on the [scoreboard](https://minecraft.wiki/w/Scoreboard) objective: `item.SlotUsed (v1.8.2 and below)`, and `item.slot_used (v1.8.3+)`*
-
-
-
-
-
-
-
-
-
-
-
-
-
