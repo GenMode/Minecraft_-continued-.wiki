@@ -8,11 +8,11 @@ Runs actions when triggered
 <br></br>
 # Features
 
-## Nbt Tags
+### NBT Tags
 
 <br></br>
 <br></br>
-### Actions
+#### Actions
 
 <details>
 <summary> Apply Damage </summary>
