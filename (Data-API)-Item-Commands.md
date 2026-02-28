@@ -8,9 +8,9 @@ Runs actions when triggered
 <br></br>
 # Features
 
-## NBT Tags
+### NBT Tags
 
-### Actions
+#### Actions
 
 <details>
 <summary> Apply Damage </summary>
@@ -136,8 +136,7 @@ Runs actions when triggered
 </details>
 
 
-<br></br>
-### Conditions
+#### Conditions
 
 <details>
 <summary> Check Predicate </summary>
@@ -200,8 +199,7 @@ Runs actions when triggered
 </details>
 
 
-<br></br>
-### Triggers
+#### Triggers
 
 <details>
 <summary> Consumed Item </summary>
