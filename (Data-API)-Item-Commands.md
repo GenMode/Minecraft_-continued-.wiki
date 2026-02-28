@@ -136,6 +136,7 @@ Runs actions when triggered
 </details>
 
 
+<br></br>
 #### Conditions
 
 <details>
@@ -199,6 +200,7 @@ Runs actions when triggered
 </details>
 
 
+<br></br>
 #### Triggers
 
 <details>
