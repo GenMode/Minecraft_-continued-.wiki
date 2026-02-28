@@ -12,7 +12,7 @@ Runs actions when triggered
 
 | MC Version | DP Update | NBT Tag | Description | Compatible Triggers | Type |
 | :-: | :-: | :- | :- | :-: | :-: |
-| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`apply_damage: <true \| #DAMAGE_PARAMETERS>`}}} <br></br><br>Inputs:</br><br>- [DAMAGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#damage)</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Damages [item](https://minecraft.wiki/w/Item) durability when triggered | any | item_command |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {`#TRIGGERS`: {`apply_damage: <true \| #DAMAGE_PARAMETERS>`}} <br></br><br>Inputs:</br><br>- [DAMAGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#damage)</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Damages [item](https://minecraft.wiki/w/Item) durability when triggered | any | item_command |
 | `1.21.4+` | `v1.8.3+` | {`item_command_data`: {`apply_damage: <true \| #DAMAGE_PARAMETERS>`}} <br></br><br>Inputs:</br><br>- [DAMAGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#damage)</br> | Damages [item](https://minecraft.wiki/w/Item) durability when triggered | any | item_command_data |
 
 ### Convert Item
