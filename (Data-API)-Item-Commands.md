@@ -80,7 +80,7 @@ Runs actions when triggered
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {use: {`delete: true`}}} | Deletes [item](https://minecraft.wiki/w/Item) when triggered | `use` | use_command |
 | `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.2` | {"minecraft:custom_data": {`#TRIGGERS`: {`delete: true`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command |
 | `1.21.4 to 1.21.11` | `v1.8.3 to v1.9.7` | {"minecraft:custom_data": {`item_commands`: [{trigger: `"#TRIGGERS"`, `delete: true`}]}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Deletes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command |
-| `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_command_data`: {`remove`: `<true \| ...>`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Removes [item](https://minecraft.wiki/w/Item) when triggered | any | item_command_data |
+| `1.21.5+` | `v1.10.0+` | {"minecraft:custom_data": {`item_command_data`: {`remove`: `<true \| ...>`}}} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Removes from [item](https://minecraft.wiki/w/Item) when triggered | any | item_command_data |
 
 ### Run Command
 
