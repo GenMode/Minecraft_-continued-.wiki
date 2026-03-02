@@ -74,7 +74,7 @@ Replaces data based on specifications
 | `1.21.5+` | `v1.10.0+` | data_api:command/modify_data/string/`...` | Modifies string based on specifications <br></br><br>Provides the following functions:</br><br></br>`count`, `split` `to_array`, `to_case`</br> | {`#DATA_SELECTORS`} <br></br><br>count & split -> {`chars: ["..."]`, `#DATA_SELECTORS`}</br> <br></br><br>to_case -> {`case: "<lower \| upper>"`, `#DATA_SELECTORS`}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br>  |
 
 <br></br>
-### Return Data
+### Return Value
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
