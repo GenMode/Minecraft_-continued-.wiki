@@ -12,8 +12,7 @@ Replaces data based on specifications
 
 | MC Version | DP Update | Function | Description | Macro Args |
 | :-: | :-: | :- | :- | :- |
-| `1.21.5 to 1.21.11` | `v1.9.0 to v1.9.7` | data_api:command/modify_data/`convert` | Converts data based on specifications <br></br><br>Can return the following data types:</br><br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br>  | {`return: "..."`, `#DATA_SELECTORS`} <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
-| `1.21.5+` | `v1.10.0+` | data_api:command/modify_data/`convert` | Converts data based on specifications <br></br><br>Can return the following data types:</br><br></br>`array`, `boolean`, `byte`, `compound`, `dec`, `double`, `float`, `hex`, `int`, `item`, `long`, `rgb`, `short`, `string`</br> | {`return: "..."`, `#DATA_SELECTORS`}</br> <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
+| `1.21.5+` | `v1.9.0+` | data_api:command/modify_data/`convert` | Converts data based on specifications <br></br><br>Can return the following data types:</br><br>`array`, `boolean`, `byte`, `compound`, `double`, `float`, `int`, `item`, `long`, `short`, `string`</br>  | {`return: "..."`, `#DATA_SELECTORS`} <br></br><br>Inputs:</br><br>- [DATA_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#data-selectors)</br> |
 
 <br></br>
 ### Export Data
