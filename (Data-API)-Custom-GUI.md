@@ -1,5 +1,8 @@
 # About
 
+#### [WARNING]: As of Data API update `1.8.0` this feature has been removed
+
+<br></br>
 Makes a functioning custom gui using an inventory([Barrel](https://minecraft.wiki/w/Barrel)) and a [Marker](https://minecraft.wiki/w/Marker) (positioned in the same location as the barrel)
 <br>- [Click here for a video demonstration](https://twitter.com/DatapackGen/status/1664710065658511362 "Datapack Gen (Twitter)")</br>
 
@@ -8,10 +11,6 @@ Makes a functioning custom gui using an inventory([Barrel](https://minecraft.wik
 - In `v1.5.2 to v1.7.2` the same tools can also be used on [Chest Minecarts](https://minecraft.wiki/w/Minecart_with_Chest) `(with minecraft:markers riding them)`
 - In `v1.5.2 to v1.7.2` the same tools can also be used on [players](https://minecraft.wiki/w/Player)
 - In `v1.6.3 to v1.7.2` [Chest Boats](https://minecraft.wiki/w/Boat_with_Chest) are now supported as well `(with minecraft:markers riding them)`
-
-<br></br>
-#### [WARNING]: As of Data API update `1.8.0` this feature has been removed
-
 
 
 
