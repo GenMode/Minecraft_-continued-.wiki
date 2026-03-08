@@ -145,6 +145,7 @@ All scores need to be held by the [Marker](https://minecraft.wiki/w/Marker) (or 
 | `1.20.5 to 1.20.6` | `v1.5.2 to v1.5.6` | data:store | PlayerGUI[{UUID: `$(UUID)`}].Pages: [{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory)  <br></br><br>Can use the following parameters:</br> <br>`page: 1.. (REQUIRED!!!)`, `Items: [...]`, `convert_data: true`, `keep_items: true`, `store_items: true` |
 | `1.21 to 1.21.3` | `v1.6.0 to v1.7.2` | data_api:store | player_gui[{uuid: `$(UUID)`}].pages: [{`...`}] | Specifies data for a player [gui](https://minecraft.wiki/w/Inventory) <br></br><br>Can use the following parameters:</br> <br>`page: 1.. (REQUIRED!!!)`, `Items: [...]`, `convert_data: true`, `keep_items: true`, `store_items: true` |
 | `1.21.4+` | `REMOVED` | | | Too complex to keep up with |
+</details>
 
 
 
