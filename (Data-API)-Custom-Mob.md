@@ -35,9 +35,9 @@ All `nbt tag` based features should be stored in an item on the [model_entity](h
 
 | MC Version | DP Update | Custom Data Tags | Description | Values |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2+` | `v1.3.0` | {data: {CustomEntityData: {animations: [`{#MODEL_STATES}`}}} <br></br><br>Inputs:</br><br>- [MODEL_STATES](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> | Sets [items](https://minecraft.wiki/w/Item) to swap to based on `base mob` conditions |
-| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data: {CustomEntityData: {animations: [`{#MODEL_STATES}`]}}} | Sets [items](https://minecraft.wiki/w/Item) to swap to based on `base mob` conditions | |
-| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.4` | {custom_entity_data: {animations: [`{#MODEL_STATES}`]}} | Sets [items](https://minecraft.wiki/w/Item) to swap to based on `base mob` conditions | |
+| `1.20.2+` | `v1.3.0` | {data: {CustomEntityData: {animations: [`{#MODEL_STATES}`}}} <br></br><br>Inputs:</br><br>- [MODEL_STATES](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#nbt-tags)</br> | Sets [items](https://minecraft.wiki/w/Item) to swap to based on `base mob` conditions |
+| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data: {CustomEntityData: {animations: [`{#MODEL_STATES}`]}}} <br></br><br>Inputs:</br><br>- [MODEL_STATES](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#nbt-tags) | Sets [items](https://minecraft.wiki/w/Item) to swap to based on `base mob` conditions | |
+| `1.20.5 to 1.21.4` | `v1.5.0 to v1.8.4` | {custom_entity_data: {animations: [`{#MODEL_STATES}`]}} <br></br><br>Inputs:</br><br>- [MODEL_STATES](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#nbt-tags) | Sets [items](https://minecraft.wiki/w/Item) to swap to based on `base mob` conditions | |
 | `1.21.2 to 1.21.4` | `v1.7.0 to v1.8.4` | {custom_entity_data: {animations: ["`...`"]}} | Sets which `base mob` data information is stored under the `custom_model_data` component | `crouching`, `dead`, `fallback`, `flying`, `hurt`, `moving`, `sitting`, `sleeping`, `standing`  |
 | `1.21.5+` | `v1.8.5+` | {custom_entity_data: {`animate: true`}} | Sets whether `base mob` data information is stored under `{custom_data: {model: {...}}}` | |
 </details>
@@ -50,6 +50,16 @@ All `nbt tag` based features should be stored in an item on the [model_entity](h
 | `1.20.2 to 1.20.4` | `v1.3.0 to v1.4.1` | {data: {CustomEntityData: {CustomBucketData: {`#ITEM_SELECTORS`}}}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> | Sets an [item](https://minecraft.wiki/w/Item) to be returned when a `base mob` has been bucketed |
 | `1.20.5 to 1.21.1` | `v1.5.0 to v1.6.3` | {custom_entity_data: {custom_bucket_data: {`#ITEM_SELECTORS`}}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> | Sets an [item](https://minecraft.wiki/w/Item) to be returned when a `base mob` has been bucketed |
 | `1.21.2+` | `v1.7.0+` | {custom_entity_data: {bucket: {`#ITEM_SELECTORS`}}} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> | Sets an [item](https://minecraft.wiki/w/Item) to be returned when a `base mob` has been bucketed |
+</details>
+
+<details>
+<summary> Dyeing </summary>
+
+| MC Version | DP Update | Custom Data Tags | Description |
+| :-: | :-: | :- | :- |
+| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data: {CustomEntityData: {`track_color: true`}}} | Sets the color of the [item model](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#entities) from the `base mob` |
+| `1.20.5 to 1.21.5` | `v1.5.0 to  v1.8.5` | {custom_entity_data: {`track_color: true`}} | Sets the color of the [item model](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#entities) from the `base mob` |
+| `1.21.5+` | `v1.9.0+` | {custom_entity_data: {track: [`"color"`]}} | Sets the color of the [item model](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#entities) from the `base mob` |
 </details>
 
 <details>
@@ -69,14 +79,11 @@ All `nbt tag` based features should be stored in an item on the [model_entity](h
 </details>
 
 <details>
-<summary> Tracking </summary>
+<summary> States and Variants </summary>
 
 | MC Version | DP Update | Custom Data Tags | Description | Values |
 | :-: | :-: | :- | :- | :- |
-| `1.20.2 to 1.20.4` | `v1.3.1 to v1.4.1` | {data: {CustomEntityData: {`track_color: true`}}} | Sets the color of the [item model](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#entities) from the `base mob` | |
-| `1.20.5 to 1.21.5` | `v1.5.0 to  v1.8.5` | {custom_entity_data: {`track_color: true`}} | Sets the color of the [item model](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#entities) from the `base mob` | |
-
-| `1.21.5+` | `v1.9.0+` | {custom_entity_data: {`...`}} | Other [tags](https://minecraft.wiki/w/Command_NBT_tags) that give functionality to custom [mobs](https://minecraft.wiki/w/Mob) <br></br><br>Can use the following parameters:</br><br>`track: ["color", "state", "variant", "type"]` | |
+| `1.21.5+` | `v1.9.0+` | {custom_entity_data: {track: ["`...`"]}} | Stores `base mob` values to `{custom_model_data: {strings: ["..."]}}` for `item_models` to detect | `state`, `variant`, `type` |
 </details>
 
 
