@@ -2,10 +2,6 @@
 
 Creates custom mobs using an invisible entity as a `base mob` and another entity to `display` a [model](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#entities) with `custom_model_data`
 
-<br></br>
-**Notes:**
-- In `v1.9.0+` `"minecraft:custom_model_data": {strings: ["..."]}` is used to specify state, variant, and type
-
 
 
 <br></br>
