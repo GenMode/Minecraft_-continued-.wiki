@@ -1,5 +1,8 @@
 # About
 
+- *Main article: [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API)*
+
+<br></br>
 Creates custom mobs using an invisible entity as a `base mob` and another entity to `display` a [model](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Custom-Mob#entities) with `custom_model_data`
 
 
