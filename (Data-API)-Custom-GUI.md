@@ -1,9 +1,8 @@
 # About
 
-- *Main article: [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API)*
-
-<br></br>
 #### [WARNING]: As of Data API update `1.8.0` this feature has been removed
+
+- *Main article: [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API)*
 
 <br></br>
 Makes a functioning custom gui using an inventory([Barrel](https://minecraft.wiki/w/Barrel)) and a [Marker](https://minecraft.wiki/w/Marker) (positioned in the same location as the barrel)
