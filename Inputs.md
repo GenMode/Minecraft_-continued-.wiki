@@ -1,9 +1,11 @@
-## Actions
-
 - *Main article: [GenMode](https://github.com/GenMode/Minecraft/wiki)*
 
+
+
 <br></br>
 <br></br>
+## Actions
+
 ### Data Actions
 
 | Action | Type | Description | Origin | Values |
