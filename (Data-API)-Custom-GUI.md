@@ -1,6 +1,5 @@
-#### [WARNING]: As of Data API update `1.8.0` this feature has been removed
+#### *[WARNING]: As of Data API update `1.8.0` this feature has been removed*
 
-<br></br>
 # About
 
 - *Main article: [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API)*
