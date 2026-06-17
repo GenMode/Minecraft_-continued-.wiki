@@ -1,5 +1,8 @@
 # About
 
+- *Main article: [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API)*
+
+<br></br>
 Replaces data based on specifications
 
 
