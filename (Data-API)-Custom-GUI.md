@@ -1,5 +1,3 @@
-#### *[WARNING]: As of Data API update `1.8.0` this feature has been removed*
-
 # About
 
 - *Main article: [Data API](https://github.com/GenMode/Minecraft/wiki/Data-API)*
@@ -13,7 +11,7 @@ Makes a functioning custom gui using an inventory([Barrel](https://minecraft.wik
 - In `v1.5.2 to v1.7.2` the same tools can also be used on [Chest Minecarts](https://minecraft.wiki/w/Minecart_with_Chest) `(with minecraft:markers riding them)`
 - In `v1.5.2 to v1.7.2` the same tools can also be used on [players](https://minecraft.wiki/w/Player)
 - In `v1.6.3 to v1.7.2` [Chest Boats](https://minecraft.wiki/w/Boat_with_Chest) are now supported as well `(with minecraft:markers riding them)`
-
+- *As of Data API update `1.8.0` this feature has been removed*
 
 
 <br></br>
