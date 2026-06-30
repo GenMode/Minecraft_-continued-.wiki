@@ -19,7 +19,7 @@ Creates custom mobs using an invisible entity as a `base mob` and another entity
 | MC Version | DP Update | Entity | Model Item Path | Description |
 | :-: | :-: | :-: | :- | :- |
 | `1.16 to 1.20.2` | `v0.1 to v0.2` | [Armor Stand](https://minecraft.wiki/w/Armor_Stand) | {ArmorItems: [{}, {}, {}, {`...`}} | The `base mob` and the `display mob` need equal scores on the objectives: `dev.MobUUID` & `dev.MobUUID2` |
-| `1.16 to 1.20.2` | `v0.1 to v0.2` | [Display Entity](https://minecraft.wiki/w/Display) | {item: {`...`}} | The `display mob` needs to be riding the `base mob` |
+| `1.20.2+` | `v1.3.0+` | [Display Entity](https://minecraft.wiki/w/Display) | {item: {`...`}} | The `display mob` needs to be riding the `base mob` |
 </details>
 
 
