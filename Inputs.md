@@ -103,12 +103,16 @@
 | `1.20.2+` | `v1.3.0+` | #NBT_SELECTORS | compound | `/tellraw` | {`#NBT_SELECTORS`} <br></br><br>Inputs:</br><br>- [NBT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#nbt-selectors)</br> |
 | `1.20.2+` | `v1.3.0+` | #SCORE_SELECTORS | compound | `data_api` | {`#SCORE_SELECTORS}` <br></br><br>Inputs:</br><br>- [SCORE_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#scoreboard-selectors)</br> |
 | `1.21.5+` | `v1.9.0+` | #SLOT_SELECTORS | compound | `data_api` | {`#SLOT_SELECTORS`} <br></br><br>Inputs:</br><br>- [SLOT_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#slot-selectors)</br> |
+| `1.21.5+` | `v1.10.4+` | biome | string | `position` | {biome: "..."} |
 | `1.21.5+` | `v1.10.0+` | chance | int/double/float | `predicate` | {chance: `<0.0 to 1.0>`} |
-| `1.21.5+` | `v1.10.0+` | color | color_id/dec/hex/rgb | `data_api` | {`color: <... \| "..." \| {...} \| [...], "random">`, `return: "<color_id \| dec \| hex \| rgb>" (optional)`} |
+| `1.21.5 to 26.1.2` | `v1.10.0 to v1.10.3` | color | color_id/dec/hex/rgb | `data_api` | {`color: <... \| "..." \| {...} \| [...], "random">`, `return: "<color_id \| dec \| hex \| rgb>" (optional)`} |
+| `1.21.5+` | `v1.10.4+` | color | color_id/dec/hex/rgb | `data_api` | {color: `<... \| "...", \| {...}, \| [...] \| {value: <... \| "...", \| {...}, \| [...]>, pool: "..." (optional), return: "<color_id \| dec \| hex \| rgb>" (optional)}>`} |
+| `1.21.5+` | `v1.10.4+` | dimension | string | `position` | {dimension: "..."} |
 | `1.21.5+` | `v1.9.0+` | entity_id | entity | `data_api` | {`entity_id: "..."`} |
 | `1.20.2+` | `v1.3.0+` | loot | string | `data_api` | {`loot: "..."`} <br>{`loot_table: "..."`}</br> |
 | `1.20.2 to 1.21.11` | `v1.3.0 to v1.9.7` | range | int | `data_api` | {`min: ...`, `max: ...`} |
 | `1.21.5+` | `v1.10.0+` | range | compound | `data_api` | {`min: ...`, `max: ...`} <br>{range: `#RANGE_PARAMETERS`}</br> <br></br><br>Inputs:</br><br>- [RANGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#range)</br> |
+| `1.21.5+` | `v1.10.4+` | rarity | compound/string | `/data` | {`#ITEM_SELECTORS`} <br></br><br>Inputs:</br><br>- [ITEM_SELECTORS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#item-selectors)</br> |
 
 ### Item Selectors
 
