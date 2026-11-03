@@ -46,6 +46,14 @@ Runs actions when triggered
 </details>
 
 <details>
+<summary> Dummy </summary>
+
+| MC Version | DP Update | Custom Data Tags | Description | Compatible Triggers | Type |
+| :-: | :-: | :- | :- | :-: | :-: |
+| `1.21.5+` | `v1.10.4+` | {item_commands: [{trigger: "`#TRIGGERS`", `dummy: true`}]} <br></br><br>Inputs:</br><br>- [TRIGGERS](https://github.com/GenMode/Minecraft_-continued-/wiki/(Data-API)-Item-Commands#triggers)</br> | Does no actions | any | item_command |
+</details>
+
+<details>
 <summary> Generate Loot </summary>
 
 | MC Version | DP Update | Custom Data Tags | Description | Compatible Triggers | Type |
