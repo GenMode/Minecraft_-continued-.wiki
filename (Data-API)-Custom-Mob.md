@@ -74,7 +74,10 @@ All `nbt tag` based features should be stored in an item on the [model_entity](h
 | `1.21.4` | `v1.8.0 to v1.8.4` | {"minecraft:custom_model_data": {flags: [`...`]}} | Stores `base mob` data values to be detected by the vanilla `item_model` feature | `1 (hurt)`, `2 (death_1)`, `3 (death_2)`, `4 (death_3)`, `5 (death_4)`, `6 (standing)`, `7 (moving)`, `8 (flying)`, `9 (sitting)`, `10 (crouching)`, `11 (sleeping)` |
 | `1.21.4` | `v1.8.0 to v1.8.4` | {"minecraft:custom_model_data": {strings: [`...`]}} | Stores `base mob` data values to be detected by the vanilla `item_model` feature | `"crouching"`, `"death_1"`, `"death_2"`, `"death_3"`, `"death_4"`, `"fallback"`, `"flying"`, `"hurt"`, `"moving"`, `"sitting"`, `"sleeping"`, `"standing"` |
 | `1.21.5+` | `v1.8.5+` | {"minecraft:custom_model_data": {flags: [`...`]}} | Stores death frame time to be detected by the vanilla `item_model` feature | `1..20` |
-| `1.21.5+` | `v1.8.5+` | {"minecraft:custom_data": {`model`: {`...`: true}}} | Sets flags based on `base mob` data for `item_models` to detect | `crouching`, `dead`, `hurt`, `moving`, `on_ground`, `scared`, `sitting`, `sleeping` |
+| `1.21.5 to 26.1.2` | `v1.8.5 to v1.10.3` | {"minecraft:custom_data": {`model`: {`...`: true}}} | Sets flags based on `base mob` data for `item_models` to detect | `crouching`, `dead`, `hurt`, `moving`, `on_ground`, `scared`, `sitting`, `sleeping` |
+| `1.21.5+` | `v1.10.4+` | {"minecraft:custom_data": {`model`: {`...`: true}}} | Sets flags based on `base mob` data for `item_models` to detect | `angry`, `crouching`, `dead`, `has_owner`, `hurt`, `moving`, `on_ground`, `scared`, `sitting`, `sleeping` |
+
+
 </details>
 
 <details>
