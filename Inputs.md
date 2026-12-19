@@ -109,6 +109,7 @@
 | `1.21.5+` | `v1.10.4+` | color | color_id/dec/hex/rgb | `data_api` | {color: `<... \| "...", \| {...}, \| [...] \| {value: <... \| "...", \| {...}, \| [...]>, pool: "..." (optional), return: "<color_id \| dec \| hex \| rgb>" (optional)}>`} |
 | `1.21.5+` | `v1.10.4+` | dimension | string | `position` | {dimension: "..."} |
 | `1.21.5+` | `v1.9.0+` | entity_id | entity | `data_api` | {`entity_id: "..."`} |
+| `1.21.5+` | `v1.10.4+` | looking_at | compound/int/string | `data_api` | <"`#ENTITY`" \| `#INT` \| {distance: `#INT`, target: `"#ENTITY"`}> |
 | `1.20.2+` | `v1.3.0+` | loot | string | `data_api` | {`loot: "..."`} <br>{`loot_table: "..."`}</br> |
 | `1.20.2 to 1.21.11` | `v1.3.0 to v1.9.7` | range | int | `data_api` | {`min: ...`, `max: ...`} |
 | `1.21.5+` | `v1.10.0+` | range | compound | `data_api` | {`min: ...`, `max: ...`} <br>{range: `#RANGE_PARAMETERS`}</br> <br></br><br>Inputs:</br><br>- [RANGE_PARAMETERS](https://github.com/GenMode/Minecraft_-continued-/wiki/Inputs#range)</br> |
